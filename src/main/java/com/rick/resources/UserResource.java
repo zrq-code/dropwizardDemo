@@ -24,7 +24,7 @@ public class UserResource {
     @GET
     @Path("/{id}")
     public ApiResponse<String> getUser(@PathParam("id") Long id) {
-        String result = userService.getUserById(id);
+        String result = userService.getUserById(id)+"";
         return ApiResponse.success(result);
     }
 }
