@@ -1,0 +1,22 @@
+# IDE 配置文件
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+target/
+
+# Maven 编译产物
+*.jar
+*.war
+*.ear
+logs/
+
+# 本地配置文件（避免上传敏感信息）
+config.yml
+*.properties
+*.xml.local
+
+# Git 无关文件
+.DS_Store
+*.log
