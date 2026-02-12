@@ -20,8 +20,7 @@ public class GlobalExceptionHandler implements ExceptionMapper<Exception> {
         log.error("接口调用异常", e);
 
         // 2. 优先处理业务异常（BizException）
-        if (e instanceof BizException) {
-            BizException bizEx = (BizException) e;
+        if (e instanceof BizException bizEx) {
             return Response.ok()
                     .type(MediaType.APPLICATION_JSON)
                     .entity(ApiResponse.fail(bizEx.getCode(), bizEx.getMessage()))

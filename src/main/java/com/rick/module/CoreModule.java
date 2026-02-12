@@ -8,10 +8,6 @@ import javax.inject.Singleton;
 
 public class CoreModule extends AbstractModule {
 
-    // 构造器传入配置（从Application的run方法传递）
-    public CoreModule() {
-    }
-
     @Override
     protected void configure() {
         // 绑定配置类（单例，全局可用）

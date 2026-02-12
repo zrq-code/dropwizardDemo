@@ -10,6 +10,7 @@ public enum ResponseCode {
     // 业务错误（用户模块）
     USER_ID_ILLEGAL(40001, "用户ID必须为正整数"),
     USER_NOT_FOUND(40002, "用户不存在"),
+    USER_EXIST(40003,"用户已存在"),
     // 系统错误
     SERVER_ERROR(500, "服务器内部错误");
 
